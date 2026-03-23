@@ -22,7 +22,7 @@ const devs = [
     "nome": "Sofia Alencar",
     "funcao": "Desenvolvedora Fullstack",
     "foto": "https://i.pravatar.cc/150?u=sofia",
-    "frase": "A melhor parte do dia é quando o bug que levou 3 horas é resolvido com uma linha."
+    "frase": "A melhor parte do dia é quando o bug que levou 2 dias é resolvido com uma linha."
   },
   {
     "nome": "André Souza",

@@ -22,7 +22,7 @@ const usuarios = [
     "id": 4,
     "Nome": "Mariana Souza",
     "usuario": "mari.souza",
-    "senha": "M4riana_Security"
+    "senha": "1234" 
   },
   {
     "id": 5,
